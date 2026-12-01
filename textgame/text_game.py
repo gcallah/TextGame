@@ -52,7 +52,6 @@ def run_menu(session, server, route=None, menu=None, form=None):
         print(str(e))
     if status != OK:
         return ERROR
-    print(f'{menu=}')
     opt = get_single_opt(menu)
     # no URL means exit!
     if not opt.get(URL):
